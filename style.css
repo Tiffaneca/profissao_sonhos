@@ -1,0 +1,133 @@
+body {
+    margin: 0;
+    padding: 30px;
+    background: linear-gradient(135deg, #0d47a1, #42a5f5);
+    font-family: 'Poppins', sans-serif;
+}
+
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    background-color: white;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 0 25px rgba(0,0,0,0.25);
+}
+
+
+h1 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 65px;
+    text-align: center;
+    color: #ffca28;
+    text-shadow: 3px 3px 8px rgba(0,0,0,0.3);
+}
+
+
+h2 {
+    font-family: 'Pacifico', cursive;
+    text-align: center;
+    color: #1565c0;
+    font-style: italic;
+    letter-spacing: 4px;
+}
+
+
+.paragrafo1 {
+    font-family: Georgia, serif;
+    font-size: 18px;
+    text-align: justify;
+}
+
+
+.paragrafo2 {
+    font-family: Verdana, sans-serif;
+    text-transform: uppercase;
+    font-weight: bold;
+    color: #1565c0;
+}
+
+
+.paragrafo3 {
+    font-family: "Courier New", monospace;
+    word-spacing: 8px;
+    text-align: center;
+}
+
+
+.paragrafo4 {
+    font-family: 'Poppins', sans-serif;
+    text-align: right;
+    text-shadow: 1px 1px 4px rgba(255, 202, 40, 0.7);
+}
+
+
+.frase {
+    margin: 35px 0;
+    text-align: center;
+    font-family: 'Pacifico', cursive;
+    font-size: 28px;
+    color: #f9a825;
+    text-decoration: underline;
+    letter-spacing: 3px;
+}
+
+
+
+
+.imagem {
+    width: 100%;
+    max-width: 650px;
+    display: block;
+    margin: 20px auto;
+    border-radius: 15px;
+    transition: 0.5s;
+}
+
+
+.imagem:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px #ffca28;
+}
+
+
+.botoes {
+    text-align: center;
+}
+
+
+button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 10px;
+    margin: 10px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+
+.btn1 {
+    background-color: #1565c0;
+    color: white;
+    transition: 0.4s;
+}
+
+
+.btn1:hover {
+    background-color: #ffca28;
+    color: #000;
+}
+
+
+.btn2 {
+    background-color: #ffca28;
+    color: #000;
+    transition: 0.4s;
+}
+
+
+.btn2:hover {
+    transform: scale(1.12);
+    box-shadow: 0 0 15px #1565c0;
+}
